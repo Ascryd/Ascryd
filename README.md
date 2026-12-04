@@ -12,7 +12,6 @@
 
 - 📫 How to reach me **cyrilflorval@gmail.com**
 
-- ⚡ Fun fact **Many years ago, i said that i will never be a developer, but.. here we are.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
